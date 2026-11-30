@@ -108,10 +108,33 @@ This scenario measures the total elapsed time for the predefined zoom operations
 
 The following values were recorded for the Shape Layer and Tile Layer scenarios.
 
+## Windows
+
 | S.No | Layer | Load Time (ms) | Default Marker (ms) | Custom Marker (ms) | Zoom (ms) |
-|---:|---|---:|---:|---:|---:|
-| 1 | Tile Layer | 58 | 12 | 159 | 37 |
-| 2 | Shape Layer | 50 | 11 | 160 | 13 |
+|------|-------|---------------:|--------------------:|-------------------:|----------:|
+| 1 | Tile | 48 | 12 | 159 | 37 |
+| 2 | Shape | 47 | 11 | 160 | 13 |
+
+## Android
+
+| S.No | Layer | Load Time (ms) | Default Marker (ms) | Custom Marker (ms) | Zoom (ms) |
+|------|-------|---------------:|--------------------:|-------------------:|----------:|
+| 1 | Tile | 219 | 27 | 349 | 108 |
+| 2 | Shape | 181 | 31 | 348 | 39 |
+
+## macOS
+
+| S.No | Layer | Load Time (ms) | Custom Marker (ms) | Default Marker (ms) | Zoom (ms) |
+|------|-------|---------------:|-------------------:|--------------------:|----------:|
+| 1 | Tile | 11 | 75 | 7 | 11 |
+| 2 | Shape | 23 | 76 | 6 | 8 |
+
+## iOS
+
+| S.No | Layer | Load Time (ms) | Custom Marker (ms) | Default Marker (ms) | Zoom (ms) |
+|------|-------|---------------:|-------------------:|--------------------:|----------:|
+| 1 | Tile | 20 | 93 | 5 | 6 |
+| 2 | Shape | 12 | 87 | 8 | 6 |
 
 ## Specifications
 
